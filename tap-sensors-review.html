@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAP Sensors foreground service demo</title>
+<style>
+body { max-width: 45rem; margin: 2rem auto; padding: 0 1rem; font: 1rem/1.55 system-ui, sans-serif; }
+video { display: block; width: min(100%, 454px); height: auto; background: #000; }
+</style>
+</head>
+<body>
+<main>
+<h1>TAP Sensors foreground service demo</h1>
+<p>TAP Sensors version 1.1.0-rc.7 (build 8). Recorded on a Wear OS emulator with simulated sensor and location readings.</p>
+<video controls playsinline preload="metadata" width="454" height="454" src="tap-sensors-foreground.mp4"></video>
+<ul>
+<li>At 0:00, TAP Sensors opens. The user requests a map update and starts Wake + map.</li>
+<li>At 0:07, the map pin and compass are visible on the separate T·A·P watch face. The service supplies the readings after the controls close.</li>
+<li>At 0:11, the face shows the simulated live BPM and pulse trace.</li>
+<li>At 0:14, the user returns to TAP Sensors and taps Stop readings.</li>
+</ul>
+<p><a href="tap-sensors-foreground.mp4">Open the MP4</a></p>
+</main>
+</body>
+</html>
